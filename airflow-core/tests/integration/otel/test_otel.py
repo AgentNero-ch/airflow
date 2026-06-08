@@ -315,7 +315,7 @@ class TestOtelIntegration:
 
     def dag_execution_for_testing_metrics(self, capfd):
         # Metrics.
-        os.environ["AIRFLOW__METRICS__OTEL_ON"] = "True"
+        os.environ["AIRFLOW__TRACES__OTEL_ON"] = "True"
         os.environ["OTEL_EXPORTER_OTLP_METRICS_ENDPOINT"] = "http://breeze-otel-collector:4318/v1/metrics"
         os.environ["OTEL_METRIC_EXPORT_INTERVAL"] = "5000"
 
